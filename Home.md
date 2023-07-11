@@ -5,10 +5,10 @@ Checkout My GitHub profile to connect with me : [My GitHub Account ](https://git
 100-Days-100-Project Repository : [100-Days-100-Projects](https://github.com/believeharsh/100-Days-100-Project) 
 
 git in touch with me :  
-# Instagram:  [My Instagram](https://www.instagram.com/bontinue_/)
-# LinkedIn: [My LinkedIn](https://www.linkedin.com/in/harsh-dahiya-3a270a247/)
-# Twitter:   
-# Thread: 
-# Youtube : 
+### #  [My Instagram](https://www.instagram.com/bontinue_/)
+### # [My LinkedIn](https://www.linkedin.com/in/harsh-dahiya-3a270a247/)
+#   
+#
+# 
 
 ![Blue Modern Eye Catching Vlog YouTube Thumbnail](https://github.com/believeharsh/100-Days-100-Project/assets/123488839/3aa8ddb0-7096-4aab-9fb5-56f0378fb565)
